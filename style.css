@@ -1,0 +1,22 @@
+body{
+    text-align:center;
+    font-family:Arial;
+}
+
+.seat{
+    width:80px;
+    height:80px;
+    margin:10px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.available{
+    background:green;
+    color:white;
+}
+
+.locked{
+    background:red;
+    color:white;
+}
